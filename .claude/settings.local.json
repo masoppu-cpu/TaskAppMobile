@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p app/\"(tabs)\" assets/images constants contexts types utils)",
+      "mcp__ide__getDiagnostics",
+      "Bash(git init)",
+      "Bash(git add .)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Task app with Expo Router\n\n- Tab navigation with tasks and calendar screens\n- Task context for state management\n- AsyncStorage persistence\n- TypeScript configuration\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
